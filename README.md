@@ -29,12 +29,8 @@
 
 ## 📫 Contato
 
-<p>
-  <a href="https://github.com/hamgram">
-    <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github">
-  </a>
-  
-  <a href="www.linkedin.com/in/hamilton-gramacho">
+  <p>
+  <a href="https://www.linkedin.com/in/hamilton-gramacho">
     <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   
